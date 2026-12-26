@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="overlay" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07121c" stop-opacity=".88"/><stop offset=".52" stop-color="#0b2533" stop-opacity=".6"/><stop offset="1" stop-color="#08202b" stop-opacity=".8"/></linearGradient>
+    <linearGradient id="device" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eff7f7"/><stop offset="1" stop-color="#b7d1d1"/></linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#54e0d0"/><stop offset="1" stop-color="#59a8f6"/></linearGradient>
+    <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.8"><feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#05151b" flood-opacity=".45"/></filter>
+  </defs>
+  <image href="sandaway-beach.jpg" x="0" y="0" width="1600" height="900" preserveAspectRatio="xMidYMid slice"/>
+  <rect width="1600" height="900" rx="28" fill="url(#overlay)"/>
+  <path d="M0 701c176-58 324 60 513 9s281-57 425-8 311 56 662-17v215H0z" fill="#0a2632" opacity=".72"/>
+  <rect x="70" y="64" width="1460" height="772" rx="29" stroke="#d9f6f1" stroke-opacity=".2"/>
+  <rect x="116" y="109" width="33" height="33" rx="10" fill="url(#teal)"/><path d="m124 117-3 8h7l-2 8 10-11h-7l2-5z" fill="#08222a"/>
+  <text x="165" y="132" fill="#e8f4f3" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">REAL-WORLD PROBLEM / PRODUCT CONCEPT</text>
+  <text x="116" y="271" fill="#f5f8f8" font-family="Arial,sans-serif" font-size="83" font-weight="700" letter-spacing="-3">Meet</text><text x="116" y="358" fill="url(#teal)" font-family="Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="-4">SandAway.</text>
+  <text x="121" y="414" fill="#deebec" font-family="Arial,sans-serif" font-size="25" font-weight="600">A cleaner way to leave the beach.</text>
+  <text x="121" y="459" fill="#c4d6d9" font-family="Arial,sans-serif" font-size="16">Sand clings to hands, legs, clothes, and footwear.</text><text x="121" y="486" fill="#c4d6d9" font-family="Arial,sans-serif" font-size="16">SandAway uses focused airflow to clear it with less effort.</text>
+  <g filter="url(#shadow)">
+    <path d="M1010 376c0-34 28-62 62-62h228c34 0 62 28 62 62v72c0 34-28 62-62 62h-228c-34 0-62-28-62-62z" fill="url(#device)" stroke="#f7ffff" stroke-width="3"/>
+    <path d="M1362 387h92c17 0 31 14 31 31v12c0 17-14 31-31 31h-92z" fill="#b4cdce" stroke="#edf8f7" stroke-width="3"/>
+    <path d="M1164 494h131l-29 162c-5 29-30 50-59 50h-39c-18 0-31-16-28-34z" fill="#c8dddd" stroke="#f3fbfa" stroke-width="3"/>
+    <path d="M1186 522h89" stroke="#8facb0" stroke-width="3" stroke-linecap="round"/><path d="M1178 553h85" stroke="#8facb0" stroke-width="3" stroke-linecap="round"/>
+    <rect x="1062" y="349" width="99" height="49" rx="12" fill="#102b36"/><text x="1079" y="370" fill="#62e0d0" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">SANDAWAY</text><text x="1079" y="386" fill="#aac4c7" font-family="Arial,sans-serif" font-size="8">CORDLESS AIR</text>
+    <rect x="1303" y="342" width="33" height="11" rx="5.5" fill="#53d6bf"/><circle cx="1327" cy="347.5" r="4" fill="#e6faf6"/>
+    <circle cx="1068" cy="436" r="17" fill="#c6dcdd" stroke="#eaf5f4" stroke-width="2"/><path d="M1068 425v11l8 5" stroke="#577780" stroke-width="2" stroke-linecap="round"/>
+    <path d="M1469 406h44m-44 23h58m-58 23h42" stroke="#61e0d4" stroke-width="4" stroke-linecap="round" opacity=".9"/><path d="M1500 396l21 10-21 10M1511 420l21 9-21 10M1495 444l20 8-20 9" stroke="#a4f5e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <ellipse cx="1239" cy="752" rx="234" ry="26" fill="#06161d" opacity=".44"/>
+  <rect x="115" y="565" width="206" height="51" rx="15" fill="#f0ffff" fill-opacity=".1" stroke="#ccf8f0" stroke-opacity=".34"/><circle cx="141" cy="590" r="6" fill="#55dfcf"/><text x="159" y="595" fill="#effbfa" font-family="Arial,sans-serif" font-size="14" font-weight="600">Portable form</text>
+  <rect x="335" y="565" width="222" height="51" rx="15" fill="#f0ffff" fill-opacity=".1" stroke="#ccf8f0" stroke-opacity=".34"/><circle cx="361" cy="590" r="6" fill="#55dfcf"/><text x="379" y="595" fill="#effbfa" font-family="Arial,sans-serif" font-size="14" font-weight="600">Rechargeable power</text>
+  <rect x="571" y="565" width="204" height="51" rx="15" fill="#f0ffff" fill-opacity=".1" stroke="#ccf8f0" stroke-opacity=".34"/><circle cx="597" cy="590" r="6" fill="#55dfcf"/><text x="615" y="595" fill="#effbfa" font-family="Arial,sans-serif" font-size="14" font-weight="600">Focused airflow</text>
+  <text x="119" y="764" fill="#c2d9da" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.5">PRODUCT INNOVATION  ·  TEAM CONCEPT  ·  BEACH-READY</text>
+</svg>
