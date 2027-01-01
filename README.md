@@ -23,3 +23,4 @@ The form validates name, email, subject, and message in the browser. It does not
 ## Accessibility and motion
 
 The page includes keyboard-operable navigation and quick commands, visible focus styles, semantic labels, reduced-motion support, and Intersection Observer-based active navigation, staggered content reveals, and project-image reveals.
+"# my_portfolio" 
